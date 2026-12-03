@@ -1,0 +1,218 @@
+{
+  "event": {
+    "title": "MONE SERMA PURAW MEROM DOSON, 2026",
+    "title_style": "curve_at_top",
+    "organizer": "ORGANISED BY: ASRA CLUB, KASIA",
+    "established": 1986,
+    "location": {
+      "village": "KASIA",
+      "post_office": "JIREI",
+      "police_station": "TIRING",
+      "district": "MBJ",
+      "state": "ODISHA",
+      "pin_code": "757053"
+    }
+  },
+  "design": {
+    "theme": "Traditional Santali Adivasi Culture",
+    "style": "Authentic Santali Folk Art",
+    "orientation": "Portrait",
+    "aspect_ratio": "2:3",
+    "background": {
+      "type": "Santali traditional village scenery",
+      "texture": "Cream parchment",
+      "blur": "Softly blurred",
+      "elements": [
+        "Santali traditional dancers",
+        "Santali musicians",
+        "Traditional drums",
+        "Trees and natural greenery",
+        "Village landscape",
+        "Santali cultural activities"
+      ]
+    },
+    "colors": [
+      "Deep Maroon",
+      "Forest Green",
+      "Earthy Brown",
+      "Warm Beige",
+      "Black",
+      "Golden Yellow"
+    ],
+    "decorations": [
+      "Santali geometric patterns",
+      "Traditional tribal borders",
+      "Santali dancing figures",
+      "Traditional musical instruments",
+      "Leaves and trees",
+      "Folk-art illustrations"
+    ],
+    "typography": {
+      "main_heading": "Bold decorative serif",
+      "section_headings": "Bold serif",
+      "body_text": "Traditional serif",
+      "alignment": "Centered",
+      "prize_layout": "Two-column prize tables"
+    }
+  },
+  "programmes": [
+    {
+      "programme_name": "FIRST DAY PROGRAMME",
+      "description": "MID NJIDA SINGAL LAGNE ENEJ HEPRAW",
+      "date": "25-12-2026",
+      "day": "FRIDAY",
+      "main_prizes": {
+        "category_1": {
+          "name": "BAHU KULI",
+          "prizes": [
+            {
+              "name": "Dressing Table",
+              "rank": "1st-5th",
+              "quantity": "5 pcs"
+            },
+            {
+              "name": "Stand Fan",
+              "rank": "6th-7th",
+              "quantity": "2 pcs"
+            },
+            {
+              "name": "Kasa Lota",
+              "rank": "8th-9th",
+              "quantity": "2 pcs"
+            },
+            {
+              "name": "Pressure Cooker",
+              "rank": "10th-11th",
+              "quantity": "2 pcs"
+            },
+            {
+              "name": "Still Handa",
+              "rank": "12th-19th",
+              "quantity": "8 pcs"
+            },
+            {
+              "name": "Still Balti",
+              "rank": "20th-27th",
+              "quantity": "8 pcs"
+            }
+          ]
+        },
+        "category_2": {
+          "name": "DANGUA KULI",
+          "prizes": [
+            {
+              "name": "Dressing Table",
+              "rank": "1st-5th",
+              "quantity": "5 pcs"
+            },
+            {
+              "name": "Stand Fan",
+              "rank": "6th-7th",
+              "quantity": "2 pcs"
+            },
+            {
+              "name": "Kasa Lota",
+              "rank": "8th-9th",
+              "quantity": "2 pcs"
+            },
+            {
+              "name": "Pressure Cooker",
+              "rank": "10th-11th",
+              "quantity": "2 pcs"
+            },
+            {
+              "name": "Still Handa",
+              "rank": "12th-19th",
+              "quantity": "8 pcs"
+            },
+            {
+              "name": "Still Balti",
+              "rank": "20th-27th",
+              "quantity": "8 pcs"
+            }
+          ]
+        }
+      },
+      "special_prizes": {
+        "heading": "SPECIAL BUDHI AYO KO LAGID",
+        "items": [
+          {
+            "name": "Saree",
+            "rank": "1st-6th",
+            "quantity": "6 pcs"
+          },
+          {
+            "name": "Sal",
+            "rank": "7th-12th",
+            "quantity": "6 pcs"
+          }
+        ]
+      }
+    },
+    {
+      "programme_name": "SECOND DAY PROGRAMME",
+      "description": "MID NJIDA LAGNE ENEJ HEPRAW",
+      "date": "26-12-2026",
+      "day": "SATURDAY",
+      "main_prizes": {
+        "category_1": {
+          "name": null,
+          "prizes": [
+            {
+              "name": "Dressing Table",
+              "rank": "1st-4th",
+              "quantity": "4 pcs"
+            },
+            {
+              "name": "Still Handa",
+              "rank": "5th-8th",
+              "quantity": "4 pcs"
+            },
+            {
+              "name": "Still Balti",
+              "rank": "9th-12th",
+              "quantity": "4 pcs"
+            },
+            {
+              "name": "Jhal Saree",
+              "rank": "13th-20th",
+              "quantity": "8 pcs"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "footer": {
+    "signatures": [
+      {
+        "designation": "PRESIDENT",
+        "name": "Ramsai Murmu",
+        "ph_no": "+918658447029"
+      },
+      {
+        "designation": "SECRETARY",
+        "name": "Mohan Murmu",
+        "ph_no": "+917894396872"
+      },
+      {
+        "designation": "CASHIER",
+        "name": "Kujanath Hembram",
+        "ph_no": "+918847837412"
+      }
+    ],
+    "illustration": "Santali traditional group dance"
+  },
+  "output": {
+    "format": "Digital Poster",
+    "aspect_ratio": "2:3",
+    "orientation": "Portrait",
+    "resolution": "High resolution",
+    "uses": [
+      "Event announcement",
+      "Prize announcement",
+      "Social media sharing",
+      "Poster printing"
+    ]
+  }
+}
