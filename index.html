@@ -510,7 +510,7 @@
     }
     
     @media print {
-
+      
       .nav,
       .actions {
         display: none
@@ -586,8 +586,275 @@
         display: none
       }
     }
+    
+    /*inata link cerdit system*/
+    
+    .footer-credit {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 13px;
+    }
+    
+    .insta-box {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border: 1px solid #ff0;
+      border-radius: 1px;
+      color: #ff1111;
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    
+    .insta-box:hover {
+      background: #ff0055;
+      color: white;
+    }
+    
+    /* EVENT COUNTDOWN */
+    
+    .countdown-section {
+      padding: 45px 15px;
+      margin: 30px auto;
+      text-align: center;
+      background: rgba(255, 248, 233, .65);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+    
+    .countdown-heading h2 {
+      margin: 9px 0;
+      color: var(--maroon);
+    }
+    
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      max-width: 650px;
+      margin: 28px auto 18px;
+    }
+    
+    .countdown-box {
+      padding: 19px 8px;
+      background: var(--paper);
+      border: 1px solid var(--gold);
+      outline: 1px solid rgba(198, 154, 58, .2);
+      outline-offset: -5px;
+    }
+    
+    .countdown-box strong {
+      display: block;
+      color: var(--maroon);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.8rem, 6vw, 3rem);
+      font-weight: bold;
+      font-variant-numeric: tabular-nums;
+    }
+    
+    .countdown-box span {
+      display: block;
+      margin-top: 7px;
+      color: var(--green);
+      font: 700 .65rem Arial, sans-serif;
+      letter-spacing: .13em;
+    }
+    
+    .countdown-note {
+      color: var(--brown);
+      font: 700 .7rem Arial, sans-serif;
+      letter-spacing: .1em;
+      line-height: 1.6;
+    }
+    
+    @media(max-width:390px) {
+      .countdown-grid {
+        gap: 7px;
+      }
+      
+      .countdown-box {
+        padding: 16px 4px;
+      }
+      
+      .countdown-box span {
+        font-size: .55rem;
+        letter-spacing: .06em;
+      }
+    }
+    
+    /* WELCOME DIALOG */
+    #welcome-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      
+      background: rgba(32, 25, 18, 0.48);
+      backdrop-filter: blur(9px);
+      -webkit-backdrop-filter: blur(9px);
+      
+      opacity: 1;
+      visibility: visible;
+      transition: opacity .35s ease, visibility .35s ease;
+    }
+    
+    #welcome-overlay.hide {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    
+    .welcome-dialog {
+      width: 100%;
+      max-width: 410px;
+      padding: 34px 25px 25px;
+      text-align: center;
+      
+      background: linear-gradient(145deg,
+          #fffaf0,
+          #f1e3c5);
+      
+      border: 1px solid var(--gold);
+      outline: 1px solid rgba(198, 154, 58, .45);
+      outline-offset: -7px;
+      
+      box-shadow: 0 20px 65px rgba(0, 0, 0, .28);
+      
+      transform: translateY(0) scale(1);
+      animation: welcomeEnter .55s ease;
+    }
+    
+    @keyframes welcomeEnter {
+      from {
+        opacity: 0;
+        transform: translateY(25px) scale(.96);
+      }
+      
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+    
+    .welcome-ornament {
+      color: var(--gold);
+      font-size: 1.25rem;
+      letter-spacing: .5em;
+      margin-bottom: 17px;
+    }
+    
+    .welcome-dialog h2 {
+      margin: 0;
+      color: var(--maroon);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 8vw, 2.7rem);
+      font-weight: 900;
+      line-height: 1.2;
+    }
+    
+    .welcome-dialog h3 {
+      margin: 12px 0 17px;
+      color: var(--green);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.3rem;
+      font-weight: 900;
+    }
+    
+    .welcome-divider {
+      width: 75%;
+      height: 1px;
+      margin: 0 auto 20px;
+      background: linear-gradient(90deg,
+          transparent,
+          var(--gold),
+          transparent);
+    }
+    
+    .welcome-dialog p {
+      margin: 0;
+      padding: 19px 14px;
+      background: rgba(198, 154, 58, .09);
+      border: 1px solid rgba(198, 154, 58, .3);
+      color: var(--brown);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.05rem;
+      line-height: 1.75;
+    }
+    
+    #welcome-close {
+      width: 100%;
+      margin-top: 23px;
+      padding: 14px;
+      border: 1px solid var(--gold);
+      border-radius: 3px;
+      
+      background: var(--maroon);
+      color: var(--paper);
+      
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1rem;
+      font-weight: bold;
+      letter-spacing: .08em;
+      
+      cursor: pointer;
+      transition: .25s;
+    }
+    
+    #welcome-close:hover {
+      background: var(--maroon-dark);
+      box-shadow: 0 5px 18px rgba(118, 43, 42, .2);
+    }
+    
+    .welcome-footer {
+      margin-top: 20px;
+      color: var(--green);
+      font: 700 .68rem Arial, sans-serif;
+      letter-spacing: .17em;
+    }
+    
+    @media(max-width:390px) {
+      .welcome-dialog {
+        padding: 30px 20px 22px;
+      }
+    }
+    
+    
   </style>
 </head>
+<!-- SAGUN DARAM WELCOME DIALOG -->
+<div id="welcome-overlay">
+  <div class="welcome-dialog">
+    
+    <div class="welcome-ornament">✦ ❖ ✦</div>
+    
+    <h2>Sagun Daram</h2>
+    
+    <h3>Joto ko ge johar.</h3>
+    
+    <div class="welcome-divider"></div>
+    
+    <p>
+      Joto ko then newta tahe ena ASRA club sed khon,
+      Mone Serma Puraw Merom Doson 2026,
+      joto ko seter hiju ma kasia atu te 🙏
+    </p>
+    
+    <button id="welcome-close">✦ Joharge ✦</button>
+    
+    <div class="welcome-footer">
+      ASRA CLUB · KASIA
+    </div>
+    
+  </div>
+</div>
 
 <body>
   <audio id="bgMusic" src="bijay.mp3" loop preload="auto"></audio>
@@ -662,6 +929,40 @@
       <div class="contact-grid" id="contacts"></div>
     </section>
   </div>
+  <!-- EVENT COUNTDOWN -->
+  <section class="countdown-section">
+    <div class="countdown-heading">
+      <div class="eyebrow">THE CELEBRATION BEGINS IN</div>
+      <h2>Event Countdown</h2>
+      <div class="ornament">✦ ❖ ✦</div>
+    </div>
+    
+    <div class="countdown-grid">
+      <div class="countdown-box">
+        <strong id="cd-days">00</strong>
+        <span>DAYS</span>
+      </div>
+      
+      <div class="countdown-box">
+        <strong id="cd-hours">00</strong>
+        <span>HOURS</span>
+      </div>
+      
+      <div class="countdown-box">
+        <strong id="cd-minutes">00</strong>
+        <span>MINUTES</span>
+      </div>
+      
+      <div class="countdown-box">
+        <strong id="cd-seconds">00</strong>
+        <span>SECONDS</span>
+      </div>
+    </div>
+    
+    <p class="countdown-note">
+      MONE SERMA PURAW MEROM DOSON · 2026
+    </p>
+  </section>
   
   <footer>
     <div class="footer-pattern">✦ ❖ ✦ ❖ ✦</div>
@@ -669,15 +970,62 @@
     <p id="footer-address"></p>
     <p>Celebrating community, heritage and Santali cultural tradition.</p>
     <p>© 2026 ASRA Club, Kasia</p>
-    <p>• created by BIJ∆Y •</p>
+    <div class="footer-credit">
+      <span>[ Created by <font color="#ff0">BIJAY //</font> ]</span>
+      
+      <a href="https://www.instagram.com/YOUR_USERNAME/" target="_blank" rel="noopener noreferrer" class="insta-box">
+        ◎ Follow me
+      </a>
+    </div>
   </footer>
   
+  
   <script>
+    // SAGUN DARAM WELCOME DIALOG
+    const welcomeOverlay = document.getElementById("welcome-overlay");
+    const welcomeClose = document.getElementById("welcome-close");
+    
+    welcomeClose.addEventListener("click", () => {
+      welcomeOverlay.classList.add("hide");
+    });
+    // EVENT COUNTDOWN
+    (function() {
+      const targetDate = new Date("2026-12-25T00:00:00+05:30").getTime();
+      
+      const elements = {
+        days: document.getElementById("cd-days"),
+        hours: document.getElementById("cd-hours"),
+        minutes: document.getElementById("cd-minutes"),
+        seconds: document.getElementById("cd-seconds")
+      };
+      
+      function updateCountdown() {
+        const remaining = targetDate - Date.now();
+        
+        if (remaining <= 0) {
+          Object.values(elements).forEach(el => el.textContent = "00");
+          return;
+        }
+        
+        const days = Math.floor(remaining / 86400000);
+        const hours = Math.floor((remaining % 86400000) / 3600000);
+        const minutes = Math.floor((remaining % 3600000) / 60000);
+        const seconds = Math.floor((remaining % 60000) / 1000);
+        
+        elements.days.textContent = String(days).padStart(2, "0");
+        elements.hours.textContent = String(hours).padStart(2, "0");
+        elements.minutes.textContent = String(minutes).padStart(2, "0");
+        elements.seconds.textContent = String(seconds).padStart(2, "0");
+      }
+      
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    })();
     const music = document.getElementById("bgMusic");
-
-document.addEventListener("click", function startMusic() {
-    music.play().catch(console.error);
-}, { once: true });
+    
+    document.addEventListener("click", function startMusic() {
+      music.play().catch(console.error);
+    }, { once: true });
     const moneySafe = (value) => value == null ? "" : String(value);
     const el = (tag, className, text) => {
       const node = document.createElement(tag);
