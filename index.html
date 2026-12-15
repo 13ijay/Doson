@@ -590,6 +590,7 @@
 </head>
 
 <body>
+  <audio id="bgMusic" src="bijay.mp3" loop preload="auto"></audio>
   <div class="topline"></div>
   <div class="wrap">
     <nav class="nav">
@@ -668,9 +669,15 @@
     <p id="footer-address"></p>
     <p>Celebrating community, heritage and Santali cultural tradition.</p>
     <p>© 2026 ASRA Club, Kasia</p>
+    <p>• created by BIJ∆Y •</p>
   </footer>
   
   <script>
+    const music = document.getElementById("bgMusic");
+
+document.addEventListener("click", function startMusic() {
+    music.play().catch(console.error);
+}, { once: true });
     const moneySafe = (value) => value == null ? "" : String(value);
     const el = (tag, className, text) => {
       const node = document.createElement(tag);
