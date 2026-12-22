@@ -540,6 +540,78 @@
       }
     }
     
+    /* OFFICIAL EVENT SONGS — matched to the existing event card styling */
+    .song-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px
+    }
+
+    .song-card {
+      display: block;
+      overflow: hidden;
+      padding: 0;
+      color: inherit;
+      text-decoration: none;
+      background: rgba(255, 248, 233, .82);
+      border: 1px solid var(--line);
+      box-shadow: 0 7px 22px rgba(67, 43, 24, .06);
+      transition: transform .2s ease, box-shadow .2s ease
+    }
+
+    .song-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow)
+    }
+
+    .song-thumb {
+      position: relative;
+      display: block;
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      background: rgba(49, 88, 61, .10)
+    }
+
+    .song-thumb img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    .song-play {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      display: grid;
+      place-items: center;
+      width: 40px;
+      height: 40px;
+      padding-left: 3px;
+      border-radius: 50%;
+      color: #fff8e9;
+      background: rgba(77, 27, 27, .9);
+      font: 700 .9rem Arial, sans-serif
+    }
+
+    .song-name {
+      display: block;
+      padding: 10px 12px;
+      color: var(--maroon);
+      font-weight: 700
+    }
+
+    .song-card:focus-visible {
+      outline: 3px solid var(--maroon);
+      outline-offset: 3px
+    }
+
+    @media(max-width:760px) {
+      .song-grid {
+        grid-template-columns: 1fr
+      }
+    }
+
     .ad {
       max-width: 360px;
       margin: 28px auto 0
@@ -880,6 +952,40 @@
         <button class="btn btn-outline" id="share-btn" type="button">SHARE EVENT ↗</button>
       </div>
     </header>
+
+
+    <section id="songs">
+      <div class="section-head">
+        <div class="kicker">ASRA Club · Kasia presents</div>
+        <h2>Official Event Songs</h2>
+        <p>The music of Mone Serma Puraw Merom Doson, 2026.</p>
+      </div>
+      <div class="song-grid">
+        <a class="song-card" href="https://youtu.be/80o9U_HfA6w" target="_blank" rel="noopener noreferrer" aria-label="Watch official event song 1 on YouTube">
+          <span class="song-thumb">
+            <img src="https://i.ytimg.com/vi/80o9U_HfA6w/maxresdefault.jpg"
+              data-fallback="https://i.ytimg.com/vi/80o9U_HfA6w/hqdefault.jpg"
+              alt="YouTube thumbnail for official event song 1"
+              loading="lazy"
+              onerror="if (this.dataset.fallback && this.src !== this.dataset.fallback) this.src = this.dataset.fallback; else this.style.visibility='hidden';">
+            <span class="song-play" aria-hidden="true">▶</span>
+          </span>
+          <span class="song-name">Official Song 1</span>
+        </a>
+
+        <a class="song-card" href="https://youtu.be/1lKG9PfzSnk" target="_blank" rel="noopener noreferrer" aria-label="Watch official event song 2 on YouTube">
+          <span class="song-thumb">
+            <img src="https://i.ytimg.com/vi/1lKG9PfzSnk/maxresdefault.jpg"
+              data-fallback="https://i.ytimg.com/vi/1lKG9PfzSnk/hqdefault.jpg"
+              alt="YouTube thumbnail for official event song 2"
+              loading="lazy"
+              onerror="if (this.dataset.fallback && this.src !== this.dataset.fallback) this.src = this.dataset.fallback; else this.style.visibility='hidden';">
+            <span class="song-play" aria-hidden="true">▶</span>
+          </span>
+          <span class="song-name">Official Song 2</span>
+        </a>
+      </div>
+    </section>
     
     <!-- AD 1 (9:16): paste image URL in src="". Optional: add href="https://..." to the <a> tag to make it clickable -->
     <div class="ad">
